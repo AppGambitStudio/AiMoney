@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "idx_news_url_unique" ON "news_events" USING btree ("url");
